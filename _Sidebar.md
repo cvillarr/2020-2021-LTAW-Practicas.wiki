@@ -1,4 +1,4 @@
-[PÁGINA PRINCIPAL CARMEN'S WIKI](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki)
+[PÁGINA PRINCIPAL](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki)
 
 ## Documentación
 
