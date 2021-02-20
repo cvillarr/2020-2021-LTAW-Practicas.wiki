@@ -34,3 +34,4 @@ _Sweet Warrior_
 # ENLACES
 
 # LICENCIA
+![](https://github.com/cvillarr/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia.png)
