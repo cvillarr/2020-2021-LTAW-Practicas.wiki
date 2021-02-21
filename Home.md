@@ -28,8 +28,8 @@ _Sweet Warrior_
 # DESCRIPCIÓN TÉCNICA DEL EQUIPO QUE UTILIZO
 |  **Ordenador**   | **Sistema operativo** | **Procesador** | **RAM**| **Funcionalidad** |  
 |------------------|-----------------------|----------------|--------|-------------------|  
-|  HP |   Partición con Ubuntu y Windows 10  |  Intel Core i7 |   ....... | Programación y trabajo principal|  
-|  HP |   Windows 10   |   .....  |   .....  | Seguimiento de las clases|
+|  HP Laptop 15-bs1xx|   Partición con Ubuntu y Windows 10  |  Intel Core i7 |  8GB | Programación y trabajo principal|  
+|  All-in-One HP |   Windows 10   |   Intel Celeron |  8GB  | Seguimiento de las clases|
 
 # ENLACES
 
