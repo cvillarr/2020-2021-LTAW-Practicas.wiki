@@ -1,5 +1,5 @@
-Welcome to the 2020-2021-LTAW-Practicas CARMEN'S wiki!
-# PORTADA
+# Welcome to the 2020-2021-LTAW-Practicas CARMEN'S wiki!
+![](https://github.com/cvillarr/2020-2021-LTAW-Practicas/blob/main/P0/wiki/portada.jpeg)
 # ÍNDICE DE CONTENIDO
 1. [**CV**](#CV)
 *  [Formación](#Formación)
