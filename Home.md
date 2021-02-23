@@ -5,7 +5,7 @@
 *  [Formación](#Formación)
 *  [Experiencia laboral](#Experiencia-laboral)
 *  [Sobre mí](#Sobre-mí)
-2. [**Descripción técnica equipo**](#DESCRIPCIÓN-TÉCNICA-DEL-EQUIPO-QUE-UTILIZO)
+2. [**Descripción técnica equipo**](#DESCRIPCION-TECNICA-DEL-EQUIPO-QUE-UTILIZO)
 3. [**Enlaces**](#ENLACES)
 4. [**Licencia**](#LICENCIA)
 
@@ -25,7 +25,8 @@
 _Sweet Warrior_
 
 
-# DESCRIPCIÓN TÉCNICA DEL EQUIPO QUE UTILIZO
+# DESCRIPCION TECNICA DEL EQUIPO QUE UTILIZO
+
 |  **Ordenador**   | **Sistema operativo** | **Procesador** | **RAM**| **Funcionalidad** |  
 |------------------|-----------------------|----------------|--------|-------------------|  
 |  HP Laptop 15-bs1xx|   Partición con Ubuntu y Windows 10  |  Intel Core i7 |  8GB | Programación y trabajo principal|  
