@@ -33,6 +33,9 @@ _Sweet Warrior_
 |  All-in-One HP |   Windows 10   |   Intel Celeron |  8GB  | Seguimiento de las clases|
 
 # ENLACES
+[wiki asignatura](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+[mi repositorio de prácticas](https://github.com/cvillarr/2020-2021-LTAW-Practicas)
+
 
 # LICENCIA
 ![](https://github.com/cvillarr/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia.png)
