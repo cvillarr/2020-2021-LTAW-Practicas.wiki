@@ -9,7 +9,7 @@ El programa principal está implementado en node.js.
 3. El servidor nos dará la bienvenida y en el terminal veremos un mensaje de que hay una nueva conexión. 
 4. Cada vez que se añada un nuevo usuario en el navegador nos dirá que se ha añadido un nuevo usuario y en el terminal veremos que hay una nueva conexión. 
 5. En el primer display que encontramos podremos poner nuestro nick, de esta manera saldrá quién es el que escribe el mensaje, en el caso de no indicarlo aparecerá como _"anónimo"_.
-6. El siguiente display es para escribir los mensajes que querramos mandar, estos mensajes llegarán a todos los usuarios que estén conectados a excepción de los siguientes comandos: *** /help :** el cual nos mostrará una lista con todos los comandos soportados
+6. El siguiente display es para escribir los mensajes que querramos mandar, estos mensajes llegarán a todos los usuarios que estén conectados a excepción de los siguientes comandos: * ** /help :** el cual nos mostrará una lista con todos los comandos soportados
 * **/list:** Devolverá el número de usuarios conectados
 * **/hello:** El servidor nos devolverá el saludo
 * **/date:** Nos devolverá la fecha
