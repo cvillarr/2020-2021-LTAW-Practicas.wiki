@@ -16,7 +16,17 @@ El programa principal está implementado en node.js.
 * **/date:** Nos devolverá la fecha
 * **/...** : cualquier mensaje que comience por la / recibirá como respuesta que no se reconoce el comando. 
 los cuales les aparecerán únicamente a la persona que lo haya escrito. 
-7. Cada vez que alguien se desconecte del chat, aparecerá un mensaje tanto en el navegador del resto de usuarios conectados como en el terminal indicando que alguien ha abandonado el chat. 
+7. Cada vez que alguien se desconecte del chat, aparecerá un mensaje tanto en el navegador del resto de usuarios conectados como en el terminal indicando que alguien ha abandonado el chat.
+
+### Archivos que encontramos en el repositorio
+server.js -> archivo principal .
+package.json -> información sobre el proyecto.
+package-lock.json -> Describe el árbol de dependencias generado para que en otras máquinas se pueda replicar igual (sin tener que guardar en el repositorio el propio arbol de dependencias).
+El resto de archivos se encuentran en la carpeta public:
+cliente.js
+index.css -> hoja de estilo.
+index.html -> página html.
+la imagen que utilizamos como fondo del chat y el .mp3 que corresponde al tono que suena cada vez que se envía un mensaje.  
 
 ### Mejoras implementadas:
 * Sonido cada vez que se envía un mensaje o hay una nueva conexión
