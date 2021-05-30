@@ -17,5 +17,18 @@ En esta aplicación podremos ver:
 6. Todos los mensajes que enviemos desde el Chat Room los podremos ver en la ventana de la aplicación de electron.
 7. Si pulsamos el botón de prueba que encontramos en la ventana de la aplicación de electron podremos ver que el mensaje que imprime aparece tanto en la ventana de la aplicación como en el navegador del Chat Room. 
 
+### Archivos que encontramos en el repositorio
+* main.js -> archivo principal.
+* index.js -> proceso de renderizado.
+* index.html -> html correspondiente a la aplicación electron.
+* index.css -> hoja de estilo de la aplicación electron.
+* package-lock.json -> Describe el árbol de dependencias generado para que en otras máquinas se pueda replicar igual (sin tener que guardar en el repositorio el propio arbol de dependencias).
+* package.json -> información sobre el proyecto.
+* Dentro de la carpeta public encontramos:  
+  * chat.html  
+  * chat.css  
+  * cliente.js  
+  Que corresponden a los mismos archivos que teníamos en la práctica 3 pero con los nombres ligeramente cambiados para que no hubiese problemas. 
+
 ### Mejoras implementadas
 Mostramos información acerca de la arquitectura, máquina, directorio del sistema. 
