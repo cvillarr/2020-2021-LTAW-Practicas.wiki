@@ -22,7 +22,7 @@ los cuales les aparecerán únicamente a la persona que lo haya escrito.
 * server.js -> archivo principal .
 * package.json -> información sobre el proyecto.
 * package-lock.json -> Describe el árbol de dependencias generado para que en otras máquinas se pueda replicar igual (sin tener que guardar en el repositorio el propio arbol de dependencias).
-* El resto de archivos se encuentran en la carpeta public:
+* El resto de archivos se encuentran en la carpeta public:  
   *cliente.js
   *index.css -> hoja de estilo.
   *index.html -> página html.
