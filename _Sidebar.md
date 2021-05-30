@@ -2,9 +2,8 @@
 
 ## Documentación
 
-* [Práctica 0](https://github.com/cvillarr/2020-2021-LTAW-Practicas/tree/main/P0)
-* [Práctica 1](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki/practica1)
-* [Práctica 2](https://github.com/cvillarr/2020-2021-LTAW-Practicas/tree/main/P2)
-* [Práctica 3](https://github.com/cvillarr/2020-2021-LTAW-Practicas/tree/main/P3)
-* [Práctica 4](https://github.com/cvillarr/2020-2021-LTAW-Practicas/tree/main/P4)
-* [Práctica 5](https://github.com/cvillarr/2020-2021-LTAW-Practicas/tree/main/P5)
+* [Práctica 1](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki/Práctica_1)
+* [Práctica 2](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki/Práctica_2)
+* [Práctica 3](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki/Práctica_3)
+* [Práctica 4](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki/Práctica_4)
+* [Práctica 5](https://github.com/cvillarr/2020-2021-LTAW-Practicas/wiki/Práctica_5)
