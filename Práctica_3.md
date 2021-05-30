@@ -23,10 +23,10 @@ los cuales les aparecerán únicamente a la persona que lo haya escrito.
 * package.json -> información sobre el proyecto.
 * package-lock.json -> Describe el árbol de dependencias generado para que en otras máquinas se pueda replicar igual (sin tener que guardar en el repositorio el propio arbol de dependencias).
 * El resto de archivos se encuentran en la carpeta public:  
-  *cliente.js
-  *index.css -> hoja de estilo.
-  *index.html -> página html.
-  *la imagen que utilizamos como fondo del chat 
+  *cliente.js  
+  *index.css -> hoja de estilo.  
+  *index.html -> página html.  
+  *la imagen que utilizamos como fondo del chat.     
   *.mp3 que corresponde al tono que suena cada vez que se envía un mensaje.  
 
 ### Mejoras implementadas:
