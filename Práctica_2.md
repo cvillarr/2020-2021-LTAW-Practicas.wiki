@@ -13,8 +13,8 @@ En la página principal implementaremos también la opción de meter un Login pa
 En el procesamiento de la compra, una vez que le usuario haya finalizado la compra, se mostrará la página con los productos seleccionarios y un formulario para rellenar los datos que falten del usuario. 
 
 ### Pasos para probar el programa
-1. Abrimos un terminal y ejecutamos el comando: <node tienda.js>
-2. Seguidamente, abrimos un navegador (se recomienda Navegador web Firefox) y buscamos <localhost:9000>
+1. Abrimos un terminal y ejecutamos el comando: `node tienda.js`
+2. Seguidamente, abrimos un navegador (se recomienda Navegador web Firefox) y buscamos `localhost:9000`
 3. Vemos la tienda de Monerías. 
 
 ### Archivos que encontramos en el repositorio
