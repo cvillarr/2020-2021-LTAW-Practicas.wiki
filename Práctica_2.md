@@ -16,11 +16,13 @@ En el procesamiento de la compra, una vez que le usuario haya finalizado la comp
 * tienda.js -> archivo principal.
 * tienda.html -> html de la página principal.
 * tienda.css -> hoja de estilo de la página principal.
+* cliente.js -> archivo para realizar las peticiones AJAX
 * Encontramos también las imágenes de cada uno de los productos que se encuentran en la tienda, con sus respectivos archivos .html y .css que corresponden a las páginas de cada producto.
 * error.html -> página de error que aparece cuando se solicita un recurso no disponible.
 * login.html -> página para rellenar el formulario.
 * procesado.html -> página que aparece una vez que metemos los datos en el formulario.
 * tienda.json -> archivo donde ponemos información acerca de los usuarios, productos con su nombre, descripción, precio y stock y los pedidos.
+
 
 
 
